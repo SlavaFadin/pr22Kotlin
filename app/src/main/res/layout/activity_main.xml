@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="МЕНЮ НАВИГАЦИИ"
+        android:textColor="@color/black"
+        android:textSize="25sp" />
+
+    <com.github.clans.fab.FloatingActionMenu
+        android:id="@+id/fabMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="bottom|center"
+        android:layout_margin="16dp"
+        app:menu_labels_position="left"
+        app:menu_shadowColor="#66000000"
+        app:menu_colorNormal="#FFFFFF"
+        app:menu_colorPressed="#E64A19"
+        app:menu_colorRipple="#D84315"
+        app:menu_icon="@drawable/menu"
+        app:menu_buttonSpacing="8dp"
+        app:menu_labels_margin="16dp"
+        app:menu_labels_textColor="#FFF"
+        app:menu_labels_textSize="14sp"
+        app:menu_labels_cornerRadius="3dp"
+        app:menu_labels_showShadow="true"
+        app:menu_openDirection="up"
+        app:menu_fab_size="normal">
+
+        <com.github.clans.fab.FloatingActionButton
+            android:id="@+id/fab1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon"
+            app:fab_size="mini"
+            app:fab_label="Практика 13"
+            app:fab_colorNormal="#FFFFFF"
+            app:fab_colorPressed="#388E3C" />
+
+        <com.github.clans.fab.FloatingActionButton
+            android:id="@+id/fab2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon"
+            app:fab_size="mini"
+            app:fab_label="Практика 14"
+            app:fab_colorNormal="#FFFFFF"
+            app:fab_colorPressed="#1976D2" />
+
+        <com.github.clans.fab.FloatingActionButton
+            android:id="@+id/fab3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon"
+            app:fab_size="mini"
+            app:fab_label="Практика 15"
+            app:fab_colorNormal="#FFFFFF"
+            app:fab_colorPressed="#F57C00" />
+
+        <com.github.clans.fab.FloatingActionButton
+            android:id="@+id/fab4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon"
+            app:fab_size="mini"
+            app:fab_label="Практика 16"
+            app:fab_colorNormal="#FFFFFF"
+            app:fab_colorPressed="#D32F2F" />
+
+    </com.github.clans.fab.FloatingActionMenu>
+
+</LinearLayout>
